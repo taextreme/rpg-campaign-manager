@@ -1,0 +1,153 @@
+{
+	"info": {
+		"_postman_id": "e1f7cbc4-6e3d-41f4-97cb-3f53f136499f",
+		"name": "DD Quest Service",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16691158"
+	},
+	"item": [
+		{
+			"name": "1. Hello",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:1323/api/v0/",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "1323",
+					"path": [
+						"api",
+						"v0",
+						""
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "2. Get Difficulties",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:1323/api/v0/difficulties",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "1323",
+					"path": [
+						"api",
+						"v0",
+						"difficulties"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "3. Get Quests",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:1323/api/v1/quests",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "1323",
+					"path": [
+						"api",
+						"v1",
+						"quests"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "4. Create Quest",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"userId\": 1,\r\n    \"title\": \"Biggest Adventure\",\r\n    \"description\": \"Journey to big dream.\",\r\n    \"levelId\": 1,\r\n    \"imageUrls\": [\"pic1\",\"pic2\", \"pic3\"],\r\n    \"isPrivate\": false\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:1323/api/v1/quest",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "1323",
+					"path": [
+						"api",
+						"v1",
+						"quest"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "5. Update Quest",
+			"request": {
+				"auth": {
+					"type": "bearer",
+					"bearer": [
+						{
+							"key": "token",
+							"value": "{{access_token}}",
+							"type": "string"
+						}
+					]
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"questId\": 1,\r\n    \"title\": \"Biggest Adventure 2\",\r\n    \"description\": \"Journey to big dream.\",\r\n    \"levelId\": 1,\r\n    \"imageUrls\": [\"pic1\",\"pic2\", \"pic3\"],\r\n    \"isPrivate\": false\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:1323/api/v1/quest",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "1323",
+					"path": [
+						"api",
+						"v1",
+						"quest"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
